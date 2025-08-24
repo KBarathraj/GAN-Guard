@@ -1,0 +1,15 @@
+rockyou.txt
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large Data Files
+*.pt
+*.txt
+
+# VS Code settings
+.vscode/
